@@ -1,4 +1,4 @@
-# ☕ຮ້ານກາເຟໂດລາ  — Specialty Coffee Shop & Smart Cafe POS Ecosystem
+# ☕ຮ້ານກາເຟໂດລາ  — DOLA COFFEE & RES
 
 <div align="center">
   <img src="screenshorts/cover.png" alt="Cafe Sync Cover Banner" width="100%" />
