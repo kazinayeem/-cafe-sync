@@ -1,4 +1,4 @@
-# ☕  — Specialty Coffee Shop & Smart Cafe POS Ecosystem
+# ☕ຮ້ານກາເຟໂດລາ  — Specialty Coffee Shop & Smart Cafe POS Ecosystem
 
 <div align="center">
   <img src="screenshorts/cover.png" alt="Cafe Sync Cover Banner" width="100%" />
